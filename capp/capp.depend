@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1746887694 source:c:\users\hp\onedrive\desktop\memory management\capp\main.c
+	<stdio.h>
+	<stdlib.h>
+
